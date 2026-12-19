@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+# generated example data and outputs
+examples/toy/data/
+examples/toy/out/
+# study-area data are not distributed
+data/
+out/
+*.gpkg

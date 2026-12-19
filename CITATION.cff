@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "virtual-sewer-v2 (vsn2): synthetic storm-sewer networks from road networks and pumping-station information"
+authors:
+  - family-names: Matsui
+    given-names: Haruki
+    affiliation: "Graduate School of Engineering, Kyoto University"
+version: 2.0.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/matsuiUOL/virtual-sewer-v2"

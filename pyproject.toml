@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vsn2"
+version = "2.0.0"
+description = "Synthetic storm-sewer networks from road networks and pumping-station information"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Haruki Matsui"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "pandas>=1.4", "networkx>=2.8", "scipy>=1.9"]
+
+[project.optional-dependencies]
+gis = ["geopandas>=0.12", "shapely>=2.0"]
+test = ["pytest"]
+
+[project.scripts]
+vsn2 = "vsn2.__main__:main"
+
+[tool.setuptools]
+packages = ["vsn2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
